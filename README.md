@@ -9,6 +9,7 @@
 <a href="https://www.linkedin.com/in/maxroorr"><img src="https://img.shields.io/badge/LinkedIn-Masroor%20Shahani-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Masroor Shahani on LinkedIn"/></a>
 <a href="https://www.linkedin.com/company/nexorallc-official"><img src="https://img.shields.io/badge/NEXORA%20LLC-Company-1E293B?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="NEXORA LLC on LinkedIn"/></a>
 <a href="https://www.nexorallc.co"><img src="https://img.shields.io/badge/Website-nexorallc.co-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NEXORA LLC website"/></a>
+<a href="mailto:contact@nexorallc.co"><img src="https://img.shields.io/badge/Email-contact%40nexorallc.co-2563EB?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email NEXORA LLC at contact@nexorallc.co"/></a>
 <a href="https://www.instagram.com/nexorallcofficial"><img src="https://img.shields.io/badge/Instagram-nexorallcofficial-1E293B?style=for-the-badge&logo=instagram&logoColor=60A5FA" alt="NEXORA LLC on Instagram"/></a>
 <a href="https://www.youtube.com/@MasroorDigitalDesk"><img src="https://img.shields.io/badge/YouTube-Masroor%20Digital%20Desk-2563EB?style=for-the-badge&logo=youtube&logoColor=white" alt="Masroor Digital Desk on YouTube"/></a>
 <a href="https://apps.microsoft.com/detail/9NTL05T2MG58"><img src="https://img.shields.io/badge/Microsoft%20Store-Sendvora-1E293B?style=for-the-badge&logo=microsoft&logoColor=60A5FA" alt="Sendvora on the Microsoft Store"/></a>
@@ -126,10 +127,11 @@ He is also the founder of **The Ray Perfumes**, and shares business and tech kno
 
 ## Work With Me
 
-Need a website, app, dashboard or automation for your business? NEXORA LLC takes it from idea to launch.
+Need a website, app, dashboard or automation for your business? NEXORA LLC takes it from idea to launch. Email **contact@nexorallc.co** for new projects or **support@nexorallc.co** for help with Sendvora and SALVAGE.
 
 <p align="center">
 <a href="https://www.nexorallc.co"><img src="https://img.shields.io/badge/Start%20A%20Project-NEXORA%20LLC-2563EB?style=for-the-badge&logo=rocket&logoColor=white" alt="Start a project with NEXORA LLC"/></a>
+<a href="mailto:contact@nexorallc.co"><img src="https://img.shields.io/badge/Email-contact%40nexorallc.co-1E293B?style=for-the-badge&logo=maildotru&logoColor=60A5FA" alt="Email contact@nexorallc.co"/></a>
 <a href="https://www.linkedin.com/in/maxroorr"><img src="https://img.shields.io/badge/Message%20Me-LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="Message Masroor Shahani on LinkedIn"/></a>
 </p>
 

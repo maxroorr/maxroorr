@@ -2,7 +2,7 @@
 <a href="https://www.nexorallc.co"><img src="./assets/hero.svg" width="100%" alt="Masroor Shahani, Founder and CEO of NEXORA LLC, software and digital agency"/></a>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=22&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Founder+%26+CEO+Of+NEXORA+LLC;Building+Sendvora%2C+SALVAGE+And+PFG;Web+And+Mobile+App+Development;Data+Automation+And+Business+Dashboards;Turning+Ideas+Into+Launched+Products" alt="Founder and CEO of NEXORA LLC, web and mobile app development, data automation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=22&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Founder+%26+CEO+Of+NEXORA+LLC;Building+Sendvora%2C+SALVAGE+And+Pennu;Web+And+Mobile+App+Development;Data+Automation+And+Business+Dashboards;Turning+Ideas+Into+Launched+Products" alt="Founder and CEO of NEXORA LLC, web and mobile app development, data automation"/>
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ He is also the founder of **The Ray Perfumes**, and shares business and tech kno
 - 🚀 Leads product strategy, design and delivery at NEXORA LLC
 - 🧩 Builds member portals, admin panels and multi-role platforms
 - 📊 Turns raw business data into dashboards, reports and automated workflows
-- 📱 Ships Android apps with automated build and release pipelines
+- 📱 Ships Android apps like Pennu with automated build and release pipelines
 - 🖥️ Publishes Windows desktop apps to the Microsoft Store (Sendvora, SALVAGE)
 - 📈 Grows brands with SEO, content and social media marketing
 
@@ -72,23 +72,25 @@ He is also the founder of **The Ray Perfumes**, and shares business and tech kno
 <table>
 <tr>
 <td width="50%"><a href="https://apps.microsoft.com/detail/9NTL05T2MG58"><img src="./assets/projects/sendvora.png" width="100%" alt="Sendvora, bulk email studio by NEXORA LLC"/></a></td>
-<td width="50%"><a href="https://github.com/maxroorr/nexora-salvage"><img src="./assets/projects/salvage.png" width="100%" alt="SALVAGE, free data recovery for Windows by NEXORA LLC"/></a></td>
+<td width="50%"><a href="https://salvage.nexorallc.co"><img src="./assets/projects/salvage.png" width="100%" alt="SALVAGE, free data recovery for Windows by NEXORA LLC"/></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**📨 [Sendvora](https://apps.microsoft.com/detail/9NTL05T2MG58)** — Bulk email studio for Windows: Lead Finder across five search engines, email verification, personal campaigns and automatic follow-ups. On the Microsoft Store.
+**📨 [Sendvora](https://sendvora.nexorallc.co)** — Bulk email studio for Windows: Lead Finder across five search engines, email verification, personal campaigns and automatic follow-ups. On the Microsoft Store.
 
 </td>
 <td width="50%" valign="top">
 
-**🛡️ [SALVAGE](https://github.com/maxroorr/nexora-salvage)** — Free data recovery for Windows: Quick and Deep Scan bring back files from formatted USB and external drives, with original names and folders.
+**🛡️ [SALVAGE](https://salvage.nexorallc.co)** — Free data recovery for Windows: Quick and Deep Scan bring back files from formatted USB and external drives, with original names and folders.
 
 </td>
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/maxroorr/pfg-app"><img src="./assets/projects/pfg-app.png" width="100%" alt="PFG Android App for Prize Fund Global"/></a></td>
 <td width="50%" valign="top">
+
+**🐧 [Pennu](https://pennu.nexorallc.co)** — Android expense and udhaar tracker you talk to like a chat: type "500 sabzi 2000 petrol" and offline AI sorts it, in 7 languages. In Google Play testing.
 
 **📱 [PFG Android App](https://github.com/maxroorr/pfg-app)** — Official Android app for the Prize Fund Global platform, built and signed automatically with GitHub Actions.
 
@@ -127,7 +129,7 @@ He is also the founder of **The Ray Perfumes**, and shares business and tech kno
 
 ## Work With Me
 
-Need a website, app, dashboard or automation for your business? NEXORA LLC takes it from idea to launch. Email **contact@nexorallc.co** for new projects or **support@nexorallc.co** for help with Sendvora and SALVAGE.
+Need a website, app, dashboard or automation for your business? NEXORA LLC takes it from idea to launch. Email **contact@nexorallc.co** for new projects or **support@nexorallc.co** for help with Sendvora, SALVAGE and Pennu.
 
 <p align="center">
 <a href="https://www.nexorallc.co"><img src="https://img.shields.io/badge/Start%20A%20Project-NEXORA%20LLC-2563EB?style=for-the-badge&logo=rocket&logoColor=white" alt="Start a project with NEXORA LLC"/></a>

@@ -90,7 +90,7 @@ He is also the founder of **The Ray Perfumes**, and shares business and tech kno
 <td width="50%"><a href="https://filejet.nexorallc.co"><img src="./assets/projects/filejet.png" width="100%" alt="FILEJET, phone to PC file sharing by NEXORA LLC"/></a></td>
 <td width="50%" valign="top">
 
-**✈️ [FILEJET](https://filejet.nexorallc.co)** — Phone to PC file sharing for Windows and Android at full Wi-Fi speed. Scan a QR to pair, send worldwide with Global Send, share your PC screen and control it from your phone. Free.
+**✈️ [FILEJET](https://filejet.nexorallc.co)** — File sharing for Windows and Android at full Wi-Fi speed: phone to phone with one QR scan, phone to PC, and worldwide with Global Send. Share your PC screen and control it from your phone. Free.
 
 </td>
 </tr>

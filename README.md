@@ -2,7 +2,7 @@
 <a href="https://www.nexorallc.co"><img src="./assets/hero.svg" width="100%" alt="Masroor Shahani, Founder and CEO of NEXORA LLC, software and digital agency"/></a>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=22&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Founder+%26+CEO+Of+NEXORA+LLC;Building+Sendvora%2C+SALVAGE+And+Pennu;Web+And+Mobile+App+Development;Data+Automation+And+Business+Dashboards;Turning+Ideas+Into+Launched+Products" alt="Founder and CEO of NEXORA LLC, web and mobile app development, data automation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=22&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Founder+%26+CEO+Of+NEXORA+LLC;Building+Sendvora%2C+SALVAGE%2C+FILEJET+And+Pennu;Web+And+Mobile+App+Development;Data+Automation+And+Business+Dashboards;Turning+Ideas+Into+Launched+Products" alt="Founder and CEO of NEXORA LLC, web and mobile app development, data automation"/>
 </p>
 
 <p align="center">
@@ -87,6 +87,14 @@ He is also the founder of **The Ray Perfumes**, and shares business and tech kno
 </td>
 </tr>
 <tr>
+<td width="50%"><a href="https://filejet.nexorallc.co"><img src="./assets/projects/filejet.png" width="100%" alt="FILEJET, phone to PC file sharing by NEXORA LLC"/></a></td>
+<td width="50%" valign="top">
+
+**✈️ [FILEJET](https://filejet.nexorallc.co)** — Phone to PC file sharing for Windows and Android at full Wi-Fi speed. Scan a QR to pair, send worldwide with Global Send, share your PC screen and control it from your phone. Free.
+
+</td>
+</tr>
+<tr>
 <td width="50%"><a href="https://github.com/maxroorr/pfg-app"><img src="./assets/projects/pfg-app.png" width="100%" alt="PFG Android App for Prize Fund Global"/></a></td>
 <td width="50%" valign="top">
 
@@ -129,7 +137,7 @@ He is also the founder of **The Ray Perfumes**, and shares business and tech kno
 
 ## Work With Me
 
-Need a website, app, dashboard or automation for your business? NEXORA LLC takes it from idea to launch. Email **contact@nexorallc.co** for new projects or **support@nexorallc.co** for help with Sendvora, SALVAGE and Pennu.
+Need a website, app, dashboard or automation for your business? NEXORA LLC takes it from idea to launch. Email **contact@nexorallc.co** for new projects or **support@nexorallc.co** for help with Sendvora, SALVAGE, FILEJET and Pennu.
 
 <p align="center">
 <a href="https://www.nexorallc.co"><img src="https://img.shields.io/badge/Start%20A%20Project-NEXORA%20LLC-2563EB?style=for-the-badge&logo=rocket&logoColor=white" alt="Start a project with NEXORA LLC"/></a>

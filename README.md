@@ -13,6 +13,7 @@
 <a href="https://www.instagram.com/nexorallcofficial"><img src="https://img.shields.io/badge/Instagram-nexorallcofficial-1E293B?style=for-the-badge&logo=instagram&logoColor=60A5FA" alt="NEXORA LLC on Instagram"/></a>
 <a href="https://www.youtube.com/@MasroorDigitalDesk"><img src="https://img.shields.io/badge/YouTube-Masroor%20Digital%20Desk-2563EB?style=for-the-badge&logo=youtube&logoColor=white" alt="Masroor Digital Desk on YouTube"/></a>
 <a href="https://apps.microsoft.com/detail/9NTL05T2MG58"><img src="https://img.shields.io/badge/Microsoft%20Store-Sendvora-1E293B?style=for-the-badge&logo=microsoft&logoColor=60A5FA" alt="Sendvora on the Microsoft Store"/></a>
+<a href="https://apps.microsoft.com/detail/9MT8RLN7LJS5"><img src="https://img.shields.io/badge/Microsoft%20Store-SALVAGE-1E293B?style=for-the-badge&logo=microsoft&logoColor=60A5FA" alt="SALVAGE on the Microsoft Store"/></a>
 </p>
 
 <p align="center">
@@ -33,7 +34,7 @@ He is also the founder of **The Ray Perfumes**, and shares business and tech kno
 - 🧩 Builds member portals, admin panels and multi-role platforms
 - 📊 Turns raw business data into dashboards, reports and automated workflows
 - 📱 Ships Android apps like Pennu with automated build and release pipelines
-- 🖥️ Publishes Windows desktop apps to the Microsoft Store (Sendvora, SALVAGE)
+- 🖥️ Publishes Windows desktop apps to the Microsoft Store (Sendvora, SALVAGE, QUBIX)
 - 📈 Grows brands with SEO, content and social media marketing
 
 ## Companies And Channels
@@ -72,17 +73,21 @@ He is also the founder of **The Ray Perfumes**, and shares business and tech kno
 <table>
 <tr>
 <td width="50%"><a href="https://apps.microsoft.com/detail/9NTL05T2MG58"><img src="./assets/projects/sendvora.png" width="100%" alt="Sendvora, bulk email studio by NEXORA LLC"/></a></td>
-<td width="50%"><a href="https://salvage.nexorallc.co"><img src="./assets/projects/salvage.png" width="100%" alt="SALVAGE, free data recovery for Windows by NEXORA LLC"/></a></td>
+<td width="50%"><a href="https://apps.microsoft.com/detail/9MT8RLN7LJS5"><img src="./assets/projects/salvage.png" width="100%" alt="SALVAGE, free data recovery for Windows by NEXORA LLC"/></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
 **📨 [Sendvora](https://sendvora.nexorallc.co)** — Bulk email studio for Windows: Lead Finder across five search engines, email verification, personal campaigns and automatic follow-ups. On the Microsoft Store.
 
+<a href="https://apps.microsoft.com/detail/9NTL05T2MG58"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="180" alt="Get Sendvora From Microsoft"/></a>
+
 </td>
 <td width="50%" valign="top">
 
 **🛡️ [SALVAGE](https://salvage.nexorallc.co)** — Free data recovery for Windows: Quick and Deep Scan bring back files from formatted USB and external drives, with original names and folders.
+
+<a href="https://apps.microsoft.com/detail/9MT8RLN7LJS5"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="180" alt="Get SALVAGE From Microsoft"/></a>
 
 </td>
 </tr>
@@ -137,7 +142,7 @@ He is also the founder of **The Ray Perfumes**, and shares business and tech kno
 
 ## Work With Me
 
-Need a website, app, dashboard or automation for your business? NEXORA LLC takes it from idea to launch. Email **contact@nexorallc.co** for new projects or **support@nexorallc.co** for help with Sendvora, SALVAGE, FILEJET and Pennu.
+Need a website, app, dashboard or automation for your business? NEXORA LLC takes it from idea to launch. Email **contact@nexorallc.co** for new projects or **support@nexorallc.co** for help with Sendvora, SALVAGE, QUBIX, FILEJET and Pennu.
 
 <p align="center">
 <a href="https://www.nexorallc.co"><img src="https://img.shields.io/badge/Start%20A%20Project-NEXORA%20LLC-2563EB?style=for-the-badge&logo=rocket&logoColor=white" alt="Start a project with NEXORA LLC"/></a>

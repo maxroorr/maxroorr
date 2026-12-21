@@ -97,6 +97,8 @@ He is also the founder of **The Ray Perfumes**, and shares business and tech kno
 
 **✈️ [FILEJET](https://filejet.nexorallc.co)** — File sharing for Windows and Android at full Wi-Fi speed: phone to phone with one QR scan, phone to PC, and worldwide with Global Send. Share your PC screen and control it from your phone. Free.
 
+**🔁 [HereToShare](https://heretoshare.online)** — Free web app: open heretoshare.online on two devices on the same Wi-Fi and share text, links, photos and files in seconds. A separate chat for each device, private spaces by code, no account and nothing to install.
+
 </td>
 </tr>
 <tr>
